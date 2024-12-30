@@ -2,7 +2,7 @@
 
 Debian: 
 ```
-sudo apt-get install libvirt-clients qemu-system qemu-kvm libvirt-daemon 
+sudo apt-get --install-recommends install libvirt-clients qemu-system qemu-kvm libvirt-daemon 
 ```
 OpenSUSE(NOT TESTED):
 ```
