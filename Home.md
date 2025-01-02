@@ -1,25 +1,5 @@
 # Install VM packages:
 
-Debian: 
-```
-sudo apt-get --install-recommends install libvirt-clients qemu-system qemu-kvm libvirt-daemon 
-```
-OpenSUSE(NOT TESTED):
-```
-sudo zypper install libvirt qemu libvirt-daemon-driver-qemu qemu-kvm
-```
-Fedora(NOT TESTED):
-```
-sudo dnf install -y qemu-kvm libvirt virt-install bridge-utils libvirt-devel virt-top libguestfs-tools guestfs-tools
-```
-Arch:
-```
-sudo pacman -S qemu-desktop qemu-img libvirt guestfs-tools libosinfo tuned
-```
-Void(NOT TESTED):
-```
-sudo xbps-install libvirt qemu
-```
 Alpine:
 ```
 doas apk add libvirt-daemon qemu-img qemu-system-x86_64 qemu-modules openrc bash
